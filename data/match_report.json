@@ -1,0 +1,188 @@
+[
+  {
+    "location": "Bellhaven Meadows of Findlay",
+    "account": "001UKEFGADQ8YCZ4YM",
+    "result": "wrong parent"
+  },
+  {
+    "location": "Bellhaven of Maplewood",
+    "account": "001L3LGR6W69J8DYYV",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of New Carlisle",
+    "account": "001AQGPZ5G5VRES536",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Wooster",
+    "account": "001W5G121A7SMRP58M",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven Terrace of Akron",
+    "account": "0019Y4J61ZBG4R00CD",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Saline",
+    "account": "001MVVAPY6U5TVYRC4",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Goshen",
+    "account": "001JQER1RMYKNRLNME",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Meadville",
+    "account": "001KC1NG7EZDEKKA3T",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Defiance",
+    "account": "001R4PXTUD9R6FNN8V",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven Woods of Toledo",
+    "account": "0014DHACE6WQU3RMM5",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Marion",
+    "account": "0015L38R1Z5947ZZP7",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven of Kalamazoo",
+    "account": "001NSHWKQD0YJLPQ20",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven Court of Altoona",
+    "account": "0011D2P3CWSHMF81C8",
+    "result": "confirmed match, no change"
+  },
+  {
+    "location": "Bellhaven Rehabilitation & Nursing of Grove City",
+    "account": "001TZCSTBZFM6K5BGN",
+    "result": "name differs"
+  },
+  {
+    "location": "Bellhaven at Sycamore Ridge",
+    "account": "00191H7JR16471SZ34",
+    "result": "name differs"
+  },
+  {
+    "location": "The Arbors at Bellhaven - Dayton",
+    "account": "0010KJFP601YNTZVDA",
+    "result": "name differs"
+  },
+  {
+    "location": "Bellhaven Healthcare Centre of Ashland",
+    "account": "001RJ0D7Z5MAZN5HX5",
+    "result": "name differs"
+  },
+  {
+    "location": "Bellhaven of Port Clinton",
+    "account": "001UELXDAKFRKB8932",
+    "result": "duplicate"
+  },
+  {
+    "location": "Bellhaven Shores of Erie",
+    "account": "001CVBBCSDM7YHN220",
+    "result": "duplicate"
+  },
+  {
+    "location": "Bellhaven of Kettering",
+    "account": "001WR41PYNWXCAE2X4",
+    "result": "duplicate; duplicate; wrong parent; name differs"
+  },
+  {
+    "location": "Bellhaven Gardens of Monroe",
+    "account": "001U1750VLVJAGG1S5",
+    "result": "duplicate; duplicate"
+  },
+  {
+    "location": "Bellhaven of Tiffin",
+    "account": "001U6RW32TY0WSXZZB",
+    "result": "wrong parent"
+  },
+  {
+    "location": "Bellhaven of Marietta",
+    "account": "001A34WFSUYHCRBLFT",
+    "result": "wrong parent"
+  },
+  {
+    "location": "Bellhaven Crossings of Lima",
+    "account": "001LGFPBJY4N9MB6KL",
+    "result": "wrong parent"
+  },
+  {
+    "location": "Bellhaven of Zanesville",
+    "account": "001H1JMVZWP46D5VUF",
+    "result": "wrong parent; name differs"
+  },
+  {
+    "location": "Bellhaven of Chagrin Falls",
+    "account": "001RJU1X4NBWC1Q0G7",
+    "result": "name differs"
+  },
+  {
+    "location": "Bellhaven Willow Creek",
+    "account": "0017MN2JYAJBDS8WQZ",
+    "result": "name differs"
+  },
+  {
+    "location": "Bellhaven of Ashtabula",
+    "account": "001NXP9X46CWEPSLSV",
+    "result": "address differs"
+  },
+  {
+    "location": "Bellhaven of Owosso",
+    "account": "001EGU7BMJ942ZTRE6",
+    "result": "duplicate"
+  },
+  {
+    "location": "Bellhaven of Portsmouth",
+    "account": "001CF3LDWVRGL09P4F",
+    "result": "address differs"
+  },
+  {
+    "location": "Bellhaven of Batavia",
+    "result": "no CRM account"
+  },
+  {
+    "location": "Bellhaven at Union Square",
+    "result": "no CRM account"
+  },
+  {
+    "location": "Bellhaven of Carlisle",
+    "result": "no CRM account"
+  },
+  {
+    "location": "Amberly Manor",
+    "result": "no CRM account"
+  },
+  {
+    "location": "Bellhaven of Chesterton",
+    "account": "0013NUZQHQUEZ8DXEG",
+    "result": "name differs"
+  },
+  {
+    "account": "00116ETS45BL7DTQP7",
+    "name": "Bellhaven Care Center of Alliance",
+    "result": "under Bellhaven but not on website"
+  },
+  {
+    "account": "0016PVXH4B25HWR7QE",
+    "name": "Bellhaven of Coldwater",
+    "result": "under Bellhaven but not on website"
+  },
+  {
+    "account": "001SXSF4ELF0Z2LGDM",
+    "name": "Bellhaven of Sandusky",
+    "result": "under Bellhaven but not on website"
+  }
+]

@@ -1,0 +1,9 @@
+# Bellhaven CRM sync: run every day at 6:00 AM (server's local time, Central for us).
+# The queue is fresh when reviewers start work. The job only proposes changes;
+# nothing is written to the CRM until someone approves it in the review app.
+#
+# Install: crontab -e, paste the line below, and change the path to where the project lives.
+# Check it:  crontab -l     Logs: logs/pipeline_YYYY-MM-DD.log
+#
+# min hour day month weekday  command
+0 6 * * * /path/to/clipboard_assessment/schedule/run_daily.sh
