@@ -1,0 +1,355 @@
+{
+  "chow:001U6RW32TY0WSXZZB": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:32:09",
+    "reason": "",
+    "title": "Change of ownership: new Bellhaven account for Bellhaven of Tiffin",
+    "type": "chow",
+    "results": [
+      "Created account 0016AA5596F760319B (Bellhaven of Tiffin)",
+      "Updated 001U6RW32TY0WSXZZB: chow_current_account: '(blank)' -> '0016AA5596F760319B'"
+    ],
+    "progress": {
+      "new": "0016AA5596F760319B"
+    }
+  },
+  "address_fix:001NXP9X46CWEPSLSV:3156 W Prospect Rd|44004": {
+    "decision": "rejected",
+    "decided_at": "2026-12-17T14:35:03",
+    "reason": "PO Box is the billing mailing address, keeping it.",
+    "title": "Fix address for Bellhaven of Ashtabula",
+    "type": "address_fix",
+    "results": [],
+    "progress": {}
+  },
+  "reparent:001UKEFGADQ8YCZ4YM->0015QAPLGS3FVYEEEM": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:13",
+    "reason": "",
+    "title": "Move Bellhaven Meadows of Findlay to Bellhaven (from no parent)",
+    "type": "reparent",
+    "results": [
+      "Updated 001UKEFGADQ8YCZ4YM: parent_id: '(blank)' -> '0015QAPLGS3FVYEEEM'"
+    ],
+    "progress": {}
+  },
+  "rename:001TZCSTBZFM6K5BGN:Bellhaven Rehabilitation & Nursing of Grove City": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:19",
+    "reason": "",
+    "title": "Rename Bellhaven Rehab and Nursing of Grove City -> Bellhaven Rehabilitation & Nursing of Grove City",
+    "type": "rename",
+    "results": [
+      "Updated 001TZCSTBZFM6K5BGN: name: 'Bellhaven Rehab and Nursing of Grove City' -> 'Bellhaven Rehabilitation & Nursing of Grove City'"
+    ],
+    "progress": {}
+  },
+  "rename:00191H7JR16471SZ34:Bellhaven at Sycamore Ridge": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:22",
+    "reason": "",
+    "title": "Rename Bellhaven of Sycamore Ridge -> Bellhaven at Sycamore Ridge",
+    "type": "rename",
+    "results": [
+      "Updated 00191H7JR16471SZ34: name: 'Bellhaven of Sycamore Ridge' -> 'Bellhaven at Sycamore Ridge'"
+    ],
+    "progress": {}
+  },
+  "rename:0010KJFP601YNTZVDA:The Arbors at Bellhaven - Dayton": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:25",
+    "reason": "",
+    "title": "Rename Arbors at Bellhaven Dayton -> The Arbors at Bellhaven - Dayton",
+    "type": "rename",
+    "results": [
+      "Updated 0010KJFP601YNTZVDA: name: 'Arbors at Bellhaven Dayton' -> 'The Arbors at Bellhaven - Dayton'"
+    ],
+    "progress": {}
+  },
+  "rename:001RJ0D7Z5MAZN5HX5:Bellhaven Healthcare Centre of Ashland": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:28",
+    "reason": "",
+    "title": "Rename Bellhaven Health Care Center of Ashland -> Bellhaven Healthcare Centre of Ashland",
+    "type": "rename",
+    "results": [
+      "Updated 001RJ0D7Z5MAZN5HX5: name: 'Bellhaven Health Care Center of Ashland' -> 'Bellhaven Healthcare Centre of Ashland'"
+    ],
+    "progress": {}
+  },
+  "duplicate:001JD2MWRA74LTSN24->001UELXDAKFRKB8932": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:31",
+    "reason": "",
+    "title": "Mark duplicate: Harborview Nursing & Rehab of Port Clinton (001JD2MWRA74LTSN24) is a copy of Bellhaven of Port Clinton (001UELXDAKFRKB8932)",
+    "type": "duplicate",
+    "results": [
+      "Updated 001JD2MWRA74LTSN24: duplicate_of_account: '(blank)' -> '001UELXDAKFRKB8932', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "duplicate:001BLYF02K97SZLZHH->001CVBBCSDM7YHN220": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:35",
+    "reason": "",
+    "title": "Mark duplicate: Harborview Shores of Erie (001BLYF02K97SZLZHH) is a copy of Bellhaven Shores of Erie (001CVBBCSDM7YHN220)",
+    "type": "duplicate",
+    "results": [
+      "Updated 001BLYF02K97SZLZHH: duplicate_of_account: '(blank)' -> '001CVBBCSDM7YHN220', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "duplicate:001B7XZAA3AFALS9GP->001WR41PYNWXCAE2X4": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:38",
+    "reason": "",
+    "title": "Mark duplicate: Kettering Senior Campus (001B7XZAA3AFALS9GP) is a copy of Kettering Care Centre (001WR41PYNWXCAE2X4)",
+    "type": "duplicate",
+    "results": [
+      "Updated 001B7XZAA3AFALS9GP: duplicate_of_account: '(blank)' -> '001WR41PYNWXCAE2X4', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "duplicate:0016KTS1UAWBRXS09J->001WR41PYNWXCAE2X4": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:41",
+    "reason": "",
+    "title": "Mark duplicate: Kettering Nursing & Rehabilitation (0016KTS1UAWBRXS09J) is a copy of Kettering Care Centre (001WR41PYNWXCAE2X4)",
+    "type": "duplicate",
+    "results": [
+      "Updated 0016KTS1UAWBRXS09J: duplicate_of_account: '(blank)' -> '001WR41PYNWXCAE2X4', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "reparent:001WR41PYNWXCAE2X4->0015QAPLGS3FVYEEEM": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:44",
+    "reason": "",
+    "title": "Move Kettering Care Centre to Bellhaven (from Harborview Care Group (Parent Account))",
+    "type": "reparent",
+    "results": [
+      "Updated 001WR41PYNWXCAE2X4: parent_id: '001FJZYHR7MLFMNPLL' -> '0015QAPLGS3FVYEEEM'"
+    ],
+    "progress": {}
+  },
+  "rename:001WR41PYNWXCAE2X4:Bellhaven of Kettering": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:46",
+    "reason": "",
+    "title": "Rename Kettering Care Centre -> Bellhaven of Kettering",
+    "type": "rename",
+    "results": [
+      "Updated 001WR41PYNWXCAE2X4: name: 'Kettering Care Centre' -> 'Bellhaven of Kettering'"
+    ],
+    "progress": {}
+  },
+  "duplicate:0011AB44D05WLA9HTX->001U1750VLVJAGG1S5": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:49",
+    "reason": "",
+    "title": "Mark duplicate: Cedar Trail of Monroe (0011AB44D05WLA9HTX) is a copy of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5)",
+    "type": "duplicate",
+    "results": [
+      "Updated 0011AB44D05WLA9HTX: duplicate_of_account: '(blank)' -> '001U1750VLVJAGG1S5', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "duplicate:00159PL81N38KM4FHM->001U1750VLVJAGG1S5": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:54",
+    "reason": "",
+    "title": "Mark duplicate: Monroe Gardens Care Center (00159PL81N38KM4FHM) is a copy of Bellhaven Gardens of Monroe (001U1750VLVJAGG1S5)",
+    "type": "duplicate",
+    "results": [
+      "Updated 00159PL81N38KM4FHM: duplicate_of_account: '(blank)' -> '001U1750VLVJAGG1S5', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "chow:001A34WFSUYHCRBLFT": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:42:57",
+    "reason": "",
+    "title": "Change of ownership: new Bellhaven account for Bellhaven of Marietta",
+    "type": "chow",
+    "results": [
+      "Created account 001624869B5AA17296 (Bellhaven of Marietta)",
+      "Updated 001A34WFSUYHCRBLFT: chow_current_account: '(blank)' -> '001624869B5AA17296'"
+    ],
+    "progress": {
+      "new": "001624869B5AA17296"
+    }
+  },
+  "reparent:001LGFPBJY4N9MB6KL->0015QAPLGS3FVYEEEM": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:00",
+    "reason": "",
+    "title": "Move Bellhaven Crossings of Lima to Bellhaven (from Harborview Care Group (Parent Account))",
+    "type": "reparent",
+    "results": [
+      "Updated 001LGFPBJY4N9MB6KL: parent_id: '001FJZYHR7MLFMNPLL' -> '0015QAPLGS3FVYEEEM'"
+    ],
+    "progress": {}
+  },
+  "reparent:001H1JMVZWP46D5VUF->0015QAPLGS3FVYEEEM": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:03",
+    "reason": "",
+    "title": "Move Cedar Trail of Zanesville to Bellhaven (from Cedar Trail Communities (Parent Account))",
+    "type": "reparent",
+    "results": [
+      "Updated 001H1JMVZWP46D5VUF: parent_id: '001FWSQ30SFW6S7604' -> '0015QAPLGS3FVYEEEM'"
+    ],
+    "progress": {}
+  },
+  "rename:001H1JMVZWP46D5VUF:Bellhaven of Zanesville": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:06",
+    "reason": "",
+    "title": "Rename Cedar Trail of Zanesville -> Bellhaven of Zanesville",
+    "type": "rename",
+    "results": [
+      "Updated 001H1JMVZWP46D5VUF: name: 'Cedar Trail of Zanesville' -> 'Bellhaven of Zanesville'"
+    ],
+    "progress": {}
+  },
+  "rename:001RJU1X4NBWC1Q0G7:Bellhaven of Chagrin Falls": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:08",
+    "reason": "",
+    "title": "Rename Riverbend Manor Care Center -> Bellhaven of Chagrin Falls",
+    "type": "rename",
+    "results": [
+      "Updated 001RJU1X4NBWC1Q0G7: name: 'Riverbend Manor Care Center' -> 'Bellhaven of Chagrin Falls'"
+    ],
+    "progress": {}
+  },
+  "rename:0017MN2JYAJBDS8WQZ:Bellhaven Willow Creek": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:10",
+    "reason": "",
+    "title": "Rename Sunny Acres Retirement Home -> Bellhaven Willow Creek",
+    "type": "rename",
+    "results": [
+      "Updated 0017MN2JYAJBDS8WQZ: name: 'Sunny Acres Retirement Home' -> 'Bellhaven Willow Creek'"
+    ],
+    "progress": {}
+  },
+  "duplicate:001QU150PM4Z15UA71->001EGU7BMJ942ZTRE6": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:14",
+    "reason": "",
+    "title": "Mark duplicate: Bellhaven of Owosso (001QU150PM4Z15UA71) is a copy of Bellhaven of Owosso (001EGU7BMJ942ZTRE6)",
+    "type": "duplicate",
+    "results": [
+      "Updated 001QU150PM4Z15UA71: duplicate_of_account: '(blank)' -> '001EGU7BMJ942ZTRE6', status: 'Active' -> 'Inactive'"
+    ],
+    "progress": {}
+  },
+  "address_fix:001CF3LDWVRGL09P4F:2222 Gallia St|45662": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:16",
+    "reason": "",
+    "title": "Fix address for Bellhaven of Portsmouth",
+    "type": "address_fix",
+    "results": [
+      "Updated 001CF3LDWVRGL09P4F: billing_zip: '45626' -> '45662'"
+    ],
+    "progress": {}
+  },
+  "new_account:https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:20",
+    "reason": "",
+    "title": "Create account: Bellhaven of Batavia",
+    "type": "new_account",
+    "results": [
+      "Created account 0015BFF1BD8D119994 (Bellhaven of Batavia)"
+    ],
+    "progress": {
+      "new": "0015BFF1BD8D119994"
+    }
+  },
+  "new_account:https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:23",
+    "reason": "",
+    "title": "Create account: Bellhaven at Union Square",
+    "type": "new_account",
+    "results": [
+      "Created account 001645D4F7FD30C143 (Bellhaven at Union Square)"
+    ],
+    "progress": {
+      "new": "001645D4F7FD30C143"
+    }
+  },
+  "new_account:https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:26",
+    "reason": "",
+    "title": "Create account: Bellhaven of Carlisle",
+    "type": "new_account",
+    "results": [
+      "Created account 0018EA6797CB6A4CB3 (Bellhaven of Carlisle)"
+    ],
+    "progress": {
+      "new": "0018EA6797CB6A4CB3"
+    }
+  },
+  "new_account:https://analyst-assessment-production.up.railway.app/communities/amberly-manor": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:30",
+    "reason": "",
+    "title": "Create account: Amberly Manor",
+    "type": "new_account",
+    "results": [
+      "Created account 001DB22D59ED8AB609 (Amberly Manor)"
+    ],
+    "progress": {
+      "new": "001DB22D59ED8AB609"
+    }
+  },
+  "rename:0013NUZQHQUEZ8DXEG:Bellhaven of Chesterton": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:32",
+    "reason": "",
+    "title": "Rename Chesterton Senior Commons -> Bellhaven of Chesterton",
+    "type": "rename",
+    "results": [
+      "Updated 0013NUZQHQUEZ8DXEG: name: 'Chesterton Senior Commons' -> 'Bellhaven of Chesterton'"
+    ],
+    "progress": {}
+  },
+  "not_on_website:00116ETS45BL7DTQP7": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:36",
+    "reason": "",
+    "title": "Flag for review: Bellhaven Care Center of Alliance is no longer on the Bellhaven website",
+    "type": "not_on_website",
+    "results": [
+      "Updated 00116ETS45BL7DTQP7: status: 'Active' -> 'Needs Review'"
+    ],
+    "progress": {}
+  },
+  "not_on_website:0016PVXH4B25HWR7QE": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:38",
+    "reason": "",
+    "title": "Flag for review: Bellhaven of Coldwater is no longer on the Bellhaven website",
+    "type": "not_on_website",
+    "results": [
+      "Updated 0016PVXH4B25HWR7QE: status: 'Active' -> 'Needs Review'"
+    ],
+    "progress": {}
+  },
+  "chow:001SXSF4ELF0Z2LGDM->0017JP8Z1UQ763BVK3": {
+    "decision": "approved",
+    "decided_at": "2026-12-17T14:43:41",
+    "reason": "",
+    "title": "Change of ownership: Bellhaven of Sandusky -> Millstone Care of Sandusky",
+    "type": "chow",
+    "results": [
+      "Updated 001SXSF4ELF0Z2LGDM: chow_current_account: '(blank)' -> '0017JP8Z1UQ763BVK3'"
+    ],
+    "progress": {}
+  }
+}
